@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقع أولاد الشيخ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --primary-color: #1e3a8a;
+      --accent-color: #d4af37;
+      --bg-color: #f8fafc;
+      --text-color: #1e293b;
+    }
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .section-transition {
+      transition: all 0.3s ease;
+    }
+    .hero-bg {
+      background: linear-gradient(135deg, #1e3a8a 0%, #334155 100%);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="hero-bg text-white py-8 px-4 text-center shadow-lg">
+    <h1 class="text-4xl md:text-5xl font-bold tracking-tight">أولاد الشيخ</h1>
+    <p class="text-sm md:text-base text-yellow-500 mt-2 tracking-widest font-light">موقع أولاد الشيخ</p>
+  </header>
+
+  <!-- Main Content Layout -->
+  <div class="container mx-auto flex-1 flex flex-col md:flex-row gap-6 p-4">
+    
+    <!-- Left Ad Area -->
+    <aside class="w-full md:w-48 bg-white border border-gray-200 p-4 rounded-lg shadow-sm text-center flex-shrink-0 flex items-center justify-center">
+      <div class="text-gray-400 text-xs uppercase tracking-wider">مساحة إعلانية</div>
+    </aside>
+
+    <!-- Center Content -->
+    <main class="flex-1 space-y-8">
+      
+      <!-- Welcome Section -->
+      <section class="bg-white p-6 rounded-lg shadow-md border-r-4 border-yellow-500">
+        <h2 class="text-xl font-semibold mb-3">مرحباً بكم في موقع أولاد الشيخ</h2>
+        <p class="text-gray-600 leading-relaxed">
+          نرحب بجميع أبناء وزوار منطقة أولاد الشيخ. هذا الموقع هو منصتكم للتواصل، توثيق تاريخنا، ومتابعة أخبار منطقتنا. ندعوكم للمشاركة الفعالة والإسهام في تطوير هذا العمل ليكون واجهة مشرفة تليق بنا جميعاً.
+        </p>
+      </section>
+
+      <!-- Sections Grid -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- History Section -->
+        <article class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 section-transition hover:shadow-md">
+          <h3 class="text-lg font-semibold text-blue-900 mb-2">التاريخ والمحطات الزمنية</h3>
+          <p class="text-gray-600 text-sm">استكشف الجذور التاريخية والأحداث التي شكلت هوية المنطقة عبر الزمن.</p>
+        </article>
+
+        <!-- Mujahideen Section -->
+        <article class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 section-transition hover:shadow-md">
+          <h3 class="text-lg font-semibold text-blue-900 mb-2">المجاهدون والثوار</h3>
+          <p class="text-gray-600 text-sm">تكريم وتوثيق سير الأبطال والمجاهدين الذين مروا على هذه الأرض ودافعوا عنها.</p>
+        </article>
+
+        <!-- Mayors Section -->
+        <article class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 section-transition hover:shadow-md">
+          <h3 class="text-lg font-semibold text-blue-900 mb-2">رؤساء البلدية</h3>
+          <p class="text-gray-600 text-sm">سجل بأسماء وتاريخ المسؤولين الذين تعاقبوا على إدارة وتنمية المنطقة.</p>
+        </article>
+
+        <!-- Nature Section -->
+        <article class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 section-transition hover:shadow-md">
+          <h3 class="text-lg font-semibold text-blue-900 mb-2">الطبيعة والمناظر</h3>
+          <p class="text-gray-600 text-sm">نافذة على الطبيعة الخلابة والمعالم الجغرافية التي تتميز بها أولاد الشيخ.</p>
+        </article>
+      </section>
+
+      <!-- Community Issues -->
+      <section class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
+        <h3 class="text-xl font-semibold text-gray-800 mb-4">قضايا واحتياجات المواطنين</h3>
+        <p class="text-gray-600 mb-4">مساحة مخصصة لطرح ومتابعة أبرز التحديات والمطالب التنموية التي تهم أهالي المنطقة.</p>
+      </section>
+
+      <!-- Maps Section -->
+      <section class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
+        <h3 class="text-xl font-semibold text-gray-800 mb-4">الخرائط والموقع الجغرافي</h3>
+        <p class="text-gray-600 text-sm mb-4">تحديد موقع المنطقة عبر الخرائط الحديثة مع الإشارة للمعالم التاريخية.</p>
+        <div class="h-48 bg-gray-100 rounded flex items-center justify-center text-gray-400">
+          [مكان عرض الخريطة التفاعلية]
+        </div>
+      </section>
+
+      <!-- Statistics Section -->
+      <section class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
+        <h3 class="text-xl font-semibold text-gray-800 mb-4">إحصائيات السكان</h3>
+        <p class="text-gray-600 text-sm">بيانات تقريبية وتوزيع الكثافة السكانية في مختلف أحياء ومداشر أولاد الشيخ.</p>
+      </section>
+
+      <!-- Visitor Counter & Interactive Section -->
+      <section class="bg-blue-50 p-6 rounded-lg shadow-sm border border-blue-100">
+        <div class="flex items-center justify-between mb-4 pb-2 border-b border-blue-200">
+          <span class="font-semibold text-blue-900">عدد الزوار</span>
+          <span class="bg-blue-900 text-white px-3 py-1 rounded-full text-sm font-bold">1,245</span>
+        </div>
+        <div class="mt-6">
+          <h4 class="font-semibold text-gray-800 mb-2">المشاركات والتعليقات</h4>
+          <p class="text-sm text-gray-600 mb-3">شاركنا برأيك أو أضف صورة تعكس جمال المنطقة:</p>
+          <textarea class="w-full p-2 border border-blue-300 rounded mb-3 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500" rows="3" placeholder="اكتب تعليقك هنا..."></textarea>
+          <input type="file" class="block w-full text-sm text-gray-500 mb-3 file:mr-4 file:py-2 file:px-4 file:rounded-md file:border-0 file:text-sm file:font-semibold file:bg-blue-900 file:text-white hover:file:bg-blue-800" accept="image/*">
+          <button class="bg-blue-900 text-white px-4 py-2 rounded shadow hover:bg-blue-800 transition">نشر المشاركة</button>
+        </div>
+      </section>
+
+      <!-- News Section -->
+      <section class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
+        <h3 class="text-xl font-semibold text-gray-800 mb-3">آخر الأخبار والمستجدات</h3>
+        <p class="text-gray-600 text-sm">نافذة مفتوحة لنشر كل ما هو جديد ومهم يتعلق بالمنطقة وفعالياتها.</p>
+      </section>
+
+    </main>
+
+    <!-- Right Ad Area -->
+    <aside class="w-full md:w-48 bg-white border border-gray-200 p-4 rounded-lg shadow-sm text-center flex-shrink-0 flex items-center justify-center">
+      <div class="text-gray-400 text-xs uppercase tracking-wider">مساحة إعلانية</div>
+    </aside>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-6 mt-8 text-center border-t border-gray-700">
+    <p class="text-sm">المطور والمبرمج: <span class="text-yellow-400 font-semibold">أبو إبراهيم قواسمي</span></p>
+  </footer>
+
+</body>
+</html>
